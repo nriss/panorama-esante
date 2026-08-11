@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INS &amp; RNIV — Panorama de la e-santé</title>
+<meta name="description" content="Résumé sourcé de l'Identité Nationale de Santé (INS) et du Référentiel national d'identitovigilance (RNIV).">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-title" href="index.html">
+      Panorama de la e-santé
+      <span class="site-subtitle">Vision synthétique et sourcée de la politique e-santé en France</span>
+    </a>
+    <nav class="top-nav">
+      <a href="index.html">Accueil</a>
+      <a href="interoperabilite.html">Interopérabilité</a>
+      <a href="ins-rniv.html" class="active">INS &amp; RNIV</a>
+    </nav>
+  </div>
+</header>
+
+<div class="content">
+
+  <div class="unofficial-banner">
+    <strong>Site non officiel.</strong> Ce panorama est une initiative personnelle exploratoire (POC), sans lien avec l'ANS. En cas de doute, se référer aux documents officiels cités en source.
+  </div>
+
+  <article>
+    <p class="doc-meta">
+      <span class="version-tag">Référentiel INS · v2.1 · déc. 2024</span>
+      <span class="version-tag">Guide d'implémentation · v3.0 · déc. 2024</span>
+      <span class="version-tag">RNIV Volet 1 · v2.0 · 13/12/2024</span>
+      · Catégorie Doctrine 2026 : Services socles — Identité
+    </p>
+    <h1>INS &amp; RNIV — Identité Nationale de Santé et identitovigilance</h1>
+
+    <div class="reading-meta">
+      <span><strong>≈ 3 min</strong> de lecture <span class="estimate-flag">(calculé : ~560 mots ÷ 200 mots/min)</span></span>
+      <span><strong>2 à 4 semaines</strong> d'implémentation initiale <span class="estimate-flag">(estimation éditoriale, non officielle)</span></span>
+    </div>
+
+    <div class="obligation-badges">
+      <span class="obligation-badge"><span class="profile">Éditeur de logiciel / DSI :</span> <span class="level">Obligatoire</span></span>
+      <span class="obligation-badge"><span class="profile">Établissement / professionnel de santé :</span> <span class="level">Obligatoire</span></span>
+    </div>
+
+    <h2>Ce que c'est</h2>
+    <p>L'<strong>Identité Nationale de Santé (INS)</strong> est l'identifiant (NIR ou NIA) que les acteurs de santé et du médico-social doivent utiliser pour référencer les données de santé des usagers pris en charge. L'obligation de référencement par l'INS est en vigueur depuis le <strong>1ᵉʳ janvier 2021</strong>. Elle est encadrée par trois documents complémentaires : le <em>Référentiel INS</em> (cadre juridique et de sécurité), le <em>Guide d'implémentation de l'INS dans les logiciels</em> (destiné aux éditeurs), et le <em>Référentiel national d'identitovigilance</em> (RNIV, volet 1 — principes communs à tous les acteurs).</p>
+
+    <div class="callout-metier">
+      <span class="callout-label">Qui est concerné</span>
+      <p style="margin:0">Le référencement par l'INS est obligatoire pour les acteurs de santé et du médico-social qui concourent à la prise en charge, au suivi médico-social ou à des actions de prévention (le « cercle de confiance »). En dehors de ce cercle, il est interdit, sauf fondement légal spécifique.</p>
+    </div>
+
+    <h2>Ce qui est obligatoire côté logiciels</h2>
+    <p>Le RNIV est opposable à l'ensemble des acteurs traitant des données de santé — usagers, professionnels de santé, mais aussi <strong>éditeurs informatiques</strong> et responsables de traitement des applications e-santé. Le Guide d'implémentation distingue deux niveaux de règles : les <strong>exigences [EXI]</strong>, qui doivent obligatoirement être implémentées dans les logiciels concernés, et les <strong>recommandations [RECO]</strong>, fortement conseillées mais non obligatoires.</p>
+    <p>Concrètement, un logiciel concerné doit : implémenter un champ INS dédié (distinct des autres identifiants type NIR sécurité sociale), récupérer le matricule INS et les traits d'identité via le téléservice INSi ou l'Appli carte Vitale, et appliquer les mêmes mesures de sécurité que pour toute donnée de santé.</p>
+
+    <div class="callout-technique">
+      <span class="callout-label">Identitovigilance (RNIV)</span>
+      <p style="margin:0">Le RNIV fixe le niveau minimal de vérification d'identité à respecter, avec des statuts d'identité croissants (provisoire → récupérée → validée → qualifiée). Le volet applicable dépend du mode d'exercice : établissement de santé (volets 1+2), établissement médico-social (volets 1+3), structure libérale de moins de 10 ETP (volets 1+4), etc. Sans identité qualifiée, les données de santé ne peuvent pas alimenter le DMP / Mon Espace Santé.</p>
+    </div>
+
+    <h2>Aller plus loin</h2>
+    <p>Une version de lecture détaillée, chapitre par chapitre, des trois documents (Référentiel INS, Guide d'implémentation, RNIV Volet 1) est en cours de publication séparée.
+      🔗 <a href="https://nriss.github.io/panorama-rniv-ins" target="_blank" rel="noopener">nriss.github.io/panorama-rniv-ins</a> <span class="status-badge status-upcoming">à venir — dépôt pas encore publié au moment de la rédaction</span>
+    </p>
+
+    <div class="sources">
+      <h2>Sources</h2>
+      <ul>
+        <li>🌐 ANS — Référentiel INS, Guide d'implémentation, RNIV : <a href="https://esante.gouv.fr/produits-services/referentiel-ins" target="_blank" rel="noopener">esante.gouv.fr/produits-services/referentiel-ins</a></li>
+        <li>🌐 Portail industriels — annexes CI-SIS, datamatrix/cartouche INS : <a href="https://industriels.esante.gouv.fr/produits-et-services/ins-referentiels-et-deploiement-de-l-identite-nationale-de-sante" target="_blank" rel="noopener">industriels.esante.gouv.fr — INS, référentiels et déploiement</a></li>
+        <li>🌐 GIE SESAM-Vitale — téléservice INSi : <a href="https://www.sesam-vitale.fr/web/sesam-vitale/insi" target="_blank" rel="noopener">sesam-vitale.fr — INSi</a></li>
+        <li>🌐 Doctrine du numérique en santé 2026 (catégorie Services socles — Identité) : <a href="https://esante.gouv.fr/doctrine" target="_blank" rel="noopener">esante.gouv.fr/doctrine</a></li>
+      </ul>
+    </div>
+  </article>
+
+</div>
+
+<footer class="site-footer">
+  Projet exploratoire non officiel — code source sur <a href="https://github.com/nriss/panorama-esante" target="_blank" rel="noopener">github.com/nriss/panorama-esante</a>
+</footer>
+
+</body>
+</html>

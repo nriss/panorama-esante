@@ -55,6 +55,7 @@ Les catégories "à venir" ou "non planifiées" restent visibles sur le site (pa
 - **Temps d'implémentation** : **estimation éditoriale**, toujours accompagnée du libellé explicite "estimation, non officielle" — jamais présentée comme une donnée sourcée ou officielle.
 - **Bandeau non-officiel** : présent sur chaque page, rappelant que le site n'a aucun caractère officiel et relève d'une démarche exploratoire (POC), sur le modèle du bandeau déjà en place dans `ref-ins-rniv/site` ("Ce site reformate le contenu... en cas de doute se référer au PDF source").
 - **Lien "aller plus loin" plutôt que duplication** : pour chaque sujet, un résumé sourcé propre + un lien de sortie vers la ressource détaillée existante (catalogue-interop-sante-fr pour l'interopérabilité, futur site public INS/RNIV) — pas de contenu détaillé dupliqué dans ce repo.
+- **Vue d'accueil synthétique et graphique** : la page d'accueil ne se limite pas à une liste textuelle des sujets — elle propose une représentation visuelle des 6 catégories de la Doctrine (grille de cartes ou schéma, avec statut disponible/à venir/non planifié par couleur). Cette vue est une **réinterprétation originale** du site, pas une reproduction de l'infographie officielle "Maison de la e-santé" de l'ANS (droits de réutilisation de cette image non vérifiés) — seule la structure texte des 6 catégories, elle-même publique et sourcée, est reprise.
 
 ## 5. Cartographie des acteurs (workstream séparé)
 
@@ -71,8 +72,8 @@ Une page transversale listera les principaux acteurs de la e-santé française e
 
 ## 7. Feuille de route par phases
 
-- **Phase 0 — Initialisation** : confirmer avec l'utilisateur l'état du repo GitHub (existe-t-il déjà ? branche cible) avant tout `git init`/push ; structure de dossiers ; adaptation du gabarit CSS/JS.
-- **Phase 1 — Page d'accueil** : bandeau non-officiel, présentation de la Doctrine du numérique en santé / Maison de la e-santé, vue des 6 catégories avec statut disponible/à venir/non planifié.
+- **Phase 0 — Initialisation** : ✅ repo GitHub confirmé existant, `git init` sur `main`, premier commit (plan-action.md, CLAUDE.md) poussé sur `https://github.com/nriss/panorama-esante`.
+- **Phase 1 — Page d'accueil** : bandeau non-officiel, présentation de la Doctrine du numérique en santé / Maison de la e-santé, **vue synthétique et graphique** des 6 catégories (grille de cartes ou schéma coloré par statut disponible/à venir/non planifié — cf. §4), adaptation du gabarit CSS/JS de `ref-ins-rniv/site`.
 - **Phase 2 — Interopérabilité** : résumé sourcé + lien vers `catalogue-interop-sante-fr`.
 - **Phase 3 — INS & RNIV** : résumé sourcé + lien vers le futur site détaillé (actuellement non publié — cf. §8).
 - **Phase 4 — Cartographie des acteurs** : recherche sourcée dédiée, puis rédaction.
