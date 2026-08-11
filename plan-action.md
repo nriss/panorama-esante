@@ -76,7 +76,7 @@ Une page transversale listera les principaux acteurs de la e-santé française e
 - **Phase 1 — Page d'accueil** : bandeau non-officiel, présentation de la Doctrine du numérique en santé / Maison de la e-santé, **vue synthétique et graphique** des 6 catégories (grille de cartes ou schéma coloré par statut disponible/à venir/non planifié — cf. §4), adaptation du gabarit CSS/JS de `ref-ins-rniv/site`.
 - **Phase 2 — Interopérabilité** : résumé sourcé + lien vers `catalogue-interop-sante-fr`.
 - **Phase 3 — INS & RNIV** : résumé sourcé + lien vers le futur site détaillé (actuellement non publié — cf. §8).
-- **Phase 4 — Cartographie des acteurs** : recherche sourcée dédiée, puis rédaction.
+- **Phase 4 — Cartographie des acteurs** : ✅ recherche sourcée (via GNIUS notamment) et page `acteurs.html` publiées — ANS, DNS, CNAM, ARS, GIE SESAM-Vitale, CNIL, HAS, GNIUS, avec mention explicite des points non confirmés par les sources (rôle exact CNAM/INSi, rôle ARS dans les décisions RNIV).
 - **Phase 5 (itération suivante)** : ProSantéConnect, Mon Espace Santé & DMP, puis autres fiches de la doctrine selon les besoins.
 
 ## 8. Points de vigilance / dépendances
