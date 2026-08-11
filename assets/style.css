@@ -246,6 +246,46 @@ article li { margin-bottom: 0.35rem; }
   font-style: italic;
 }
 
+/* ---------- Schéma cliquable "maison de la e-santé" (réinterprétation) ---------- */
+
+.house-diagram-wrap { margin: 1.5rem 0 2rem; }
+
+.house-diagram { width: 100%; height: auto; max-width: 640px; display: block; margin: 0 auto; }
+
+.house-zone rect,
+.house-zone path {
+  stroke-width: 1.5;
+  transition: filter 0.15s ease, stroke-width 0.15s ease;
+}
+
+.house-zone:hover rect,
+.house-zone:hover path,
+.house-zone:focus rect,
+.house-zone:focus path {
+  filter: brightness(0.94);
+  stroke-width: 2.5;
+}
+
+:root:not([data-theme="light"]) .house-zone:hover rect,
+:root:not([data-theme="light"]) .house-zone:hover path,
+:root:not([data-theme="light"]) .house-zone:focus rect,
+:root:not([data-theme="light"]) .house-zone:focus path {
+  filter: brightness(1.25);
+}
+
+.house-zone { cursor: pointer; outline: none; }
+.house-zone text { pointer-events: none; user-select: none; }
+
+.house-zone .zone-title { font-size: 15px; font-weight: 700; fill: var(--text); }
+.house-zone .zone-sub { font-size: 11px; fill: var(--text-muted); }
+
+.house-caption {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+
 /* ---------- Grille des catégories (vue synthétique de la Doctrine) ---------- */
 
 .category-grid {

@@ -43,12 +43,65 @@
     <p style="margin:0">Ce site ne reproduit pas l'infographie officielle de l'ANS (dont les droits de réutilisation n'ont pas été vérifiés). La vue ci-dessous est une réinterprétation graphique originale, construite à partir de la seule structure textuelle publique des 6 catégories.</p>
   </div>
 
+  <h2>Vue interactive : la maison de la e-santé</h2>
+  <p>Schéma cliquable — chaque zone renvoie à la catégorie correspondante ci-dessous. <strong>Fondations</strong> = règles techniques communes, <strong>étages</strong> = services socles utilisés par les professionnels et les usagers, <strong>toit</strong> = services métiers et services usagers/autorités. Rappel : ceci est une réinterprétation graphique originale, pas une reproduction de l'infographie officielle de l'ANS.</p>
+
+  <div class="house-diagram-wrap">
+    <svg class="house-diagram" viewBox="0 0 640 420" role="img" aria-label="Schéma cliquable des 6 catégories de la Doctrine du numérique en santé, en forme de maison">
+
+      <a class="house-zone" href="#cat-5" aria-label="Catégorie 5 : Services métiers">
+        <title>Catégorie 5 — Services métiers</title>
+        <path d="M40,220 L320,220 L320,80 L160,80 Z" fill="var(--banner-bg)" stroke="var(--banner-border)"/>
+        <text class="zone-title" x="180" y="185" text-anchor="middle">5</text>
+        <text class="zone-sub" x="180" y="203" text-anchor="middle">Services métiers</text>
+      </a>
+
+      <a class="house-zone" href="#cat-6" aria-label="Catégorie 6 : Services usagers, autorités sanitaires et données">
+        <title>Catégorie 6 — Services usagers, autorités sanitaires &amp; données</title>
+        <path d="M320,220 L600,220 L480,80 L320,80 Z" fill="var(--banner-bg)" stroke="var(--banner-border)"/>
+        <text class="zone-title" x="460" y="185" text-anchor="middle">6</text>
+        <text class="zone-sub" x="460" y="203" text-anchor="middle">Usagers &amp; autorités</text>
+      </a>
+
+      <a class="house-zone" href="#cat-2" aria-label="Catégorie 2 : Services socles, Identité">
+        <title>Catégorie 2 — Services socles : Identité</title>
+        <rect x="40" y="220" width="187" height="120" fill="var(--bg-callout)" stroke="var(--bg-callout-border)"/>
+        <text class="zone-title" x="133" y="275" text-anchor="middle">2</text>
+        <text class="zone-sub" x="133" y="293" text-anchor="middle">Identité</text>
+      </a>
+
+      <a class="house-zone" href="#cat-3" aria-label="Catégorie 3 : Services socles, Offre de soins et orientation">
+        <title>Catégorie 3 — Services socles : Offre de soins &amp; orientation</title>
+        <rect x="227" y="220" width="186" height="120" fill="var(--bg-callout)" stroke="var(--bg-callout-border)"/>
+        <text class="zone-title" x="320" y="269" text-anchor="middle">3</text>
+        <text class="zone-sub" x="320" y="287" text-anchor="middle">Offre de soins</text>
+        <text class="zone-sub" x="320" y="301" text-anchor="middle">&amp; orientation</text>
+      </a>
+
+      <a class="house-zone" href="#cat-4" aria-label="Catégorie 4 : Services socles, Échange et partage">
+        <title>Catégorie 4 — Services socles : Échange &amp; partage</title>
+        <rect x="413" y="220" width="187" height="120" fill="var(--bg-callout)" stroke="var(--bg-callout-border)"/>
+        <text class="zone-title" x="506" y="275" text-anchor="middle">4</text>
+        <text class="zone-sub" x="506" y="293" text-anchor="middle">Échange &amp; partage</text>
+      </a>
+
+      <a class="house-zone" href="#cat-1" aria-label="Catégorie 1 : Règles socles">
+        <title>Catégorie 1 — Règles socles (CI-SIS, PGSSI-S/HDS, CENS)</title>
+        <rect x="40" y="340" width="560" height="60" fill="var(--bg-tech)" stroke="var(--bg-tech-border)"/>
+        <text class="zone-title" x="320" y="365" text-anchor="middle">1</text>
+        <text class="zone-sub" x="320" y="383" text-anchor="middle">Règles socles — CI-SIS, PGSSI-S/HDS, CENS</text>
+      </a>
+
+    </svg>
+    <p class="house-caption">Cliquer sur une zone pour aller à la catégorie correspondante.</p>
+  </div>
+
   <h2>Vue d'ensemble des 6 catégories</h2>
   <p>Chaque carte correspond à une catégorie de la Doctrine. Les sujets qu'elle contient sont marqués selon leur statut sur ce site : <span class="status-badge status-available">disponible</span> un résumé sourcé existe déjà, <span class="status-badge status-upcoming">à venir</span> prévu dans une prochaine itération, <span class="status-badge status-unplanned">non planifié</span> pas encore programmé.</p>
 
   <div class="category-grid">
 
-    <div class="category-card">
+    <div class="category-card" id="cat-1">
       <span class="category-number">Catégorie 1</span>
       <h3>Règles socles</h3>
       <ul>
@@ -58,7 +111,7 @@
       </ul>
     </div>
 
-    <div class="category-card">
+    <div class="category-card" id="cat-2">
       <span class="category-number">Catégorie 2</span>
       <h3>Services socles — Identité</h3>
       <ul>
@@ -68,7 +121,7 @@
       </ul>
     </div>
 
-    <div class="category-card">
+    <div class="category-card" id="cat-3">
       <span class="category-number">Catégorie 3</span>
       <h3>Services socles — Offre de soins &amp; orientation</h3>
       <ul>
@@ -76,7 +129,7 @@
       </ul>
     </div>
 
-    <div class="category-card">
+    <div class="category-card" id="cat-4">
       <span class="category-number">Catégorie 4</span>
       <h3>Services socles — Échange &amp; partage</h3>
       <ul>
@@ -85,7 +138,7 @@
       </ul>
     </div>
 
-    <div class="category-card">
+    <div class="category-card" id="cat-5">
       <span class="category-number">Catégorie 5</span>
       <h3>Services métiers</h3>
       <ul>
@@ -93,7 +146,7 @@
       </ul>
     </div>
 
-    <div class="category-card">
+    <div class="category-card" id="cat-6">
       <span class="category-number">Catégorie 6</span>
       <h3>Services usagers, autorités sanitaires &amp; données</h3>
       <ul>
